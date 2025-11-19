@@ -21,7 +21,7 @@ class _ListaFilmesScreenState extends State<ListaFilmesScreen> {
       context: context,
       builder: (_) => AlertDialog(
         title: const Text('Grupo'),
-        content: const Text('Nome do grupo: Seu Grupo Aqui'),
+        content: const Text('Feito por Claudio Junior'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context),
@@ -35,9 +35,7 @@ class _ListaFilmesScreenState extends State<ListaFilmesScreen> {
   void _abrirFormulario({Filme? filme}) {
     Navigator.push(
       context,
-      MaterialPageRoute(
-        builder: (_) => FormFilmeScreen(filme: filme),
-      ),
+      MaterialPageRoute(builder: (_) => FormFilmeScreen(filme: filme)),
     );
   }
 
@@ -65,9 +63,7 @@ class _ListaFilmesScreenState extends State<ListaFilmesScreen> {
     if (result == 'detalhes') {
       Navigator.push(
         context,
-        MaterialPageRoute(
-          builder: (_) => DetalhesFilmeScreen(filme: filme),
-        ),
+        MaterialPageRoute(builder: (_) => DetalhesFilmeScreen(filme: filme)),
       );
     } else if (result == 'alterar') {
       _abrirFormulario(filme: filme);
@@ -117,10 +113,7 @@ class _ListaFilmesScreenState extends State<ListaFilmesScreen> {
                   color: Colors.red,
                   alignment: Alignment.centerRight,
                   padding: const EdgeInsets.only(right: 16),
-                  child: const Icon(
-                    Icons.delete,
-                    color: Colors.white,
-                  ),
+                  child: const Icon(Icons.delete, color: Colors.white),
                 ),
                 onDismissed: (_) async {
                   if (filme.id != null) {
@@ -146,9 +139,7 @@ class _ListaFilmesScreenState extends State<ListaFilmesScreen> {
                       Text('${filme.genero} • ${filme.ano}'),
                       RatingBarIndicator(
                         rating: filme.pontuacao,
-                        itemBuilder: (context, index) => const Icon(
-                          Icons.star,
-                        ),
+                        itemBuilder: (context, index) => const Icon(Icons.star),
                         itemCount: 5,
                         itemSize: 18,
                       ),
