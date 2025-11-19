@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70423823784",
+    "project_id": "locadora-07341411",
+    "storage_bucket": "locadora-07341411.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70423823784:android:7724fda0af381e4acd499d",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALgowZpDB2wRprDtb0ou1RSGt7iEjyX_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
